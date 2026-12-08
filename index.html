@@ -940,9 +940,9 @@
 
         <div class="reveal-block">
           <div class="invite-label">Trân Trọng Kính Mời</div>
-          <div class="guest-name" id="displayGuest">Quý Khách cùng Gia đình</div>
+          <div class="guest-name" id="displayGuest">Quý Gia đình</div>
           <p class="invite-text">
-            Đến chung vui, nâng ly chúc mừng và dự bữa cơm thân mật nhân dịp lễ khánh thành ngôi nhà mới của vợ chồng:
+            Đến chung vui, chúc mừng và dự bữa cơm thân mật nhân dịp lễ khánh thành ngôi nhà mới của vợ chồng:
           </p>
         </div>
 
@@ -988,7 +988,7 @@
             📅 Lưu lịch (17h30 • 12/12/2026)
           </button>
           <button class="btn btn-celebrate" type="button" onclick="sendBlessing()">
-            🥂 Bấm chúc mừng Tân Gia Tuấn &amp; Oanh
+            🥂 Gửi lời chúc mừng Tân Gia Tuấn &amp; Oanh
           </button>
         </div>
         <div class="celebrate-msg" id="celebrateMsg"></div>
@@ -1289,7 +1289,7 @@
       const time = document.getElementById('inputTime').value.trim();
       const phone = document.getElementById('inputPhone').value.trim();
 
-      document.getElementById('displayGuest').textContent = guest || 'Quý Khách cùng Gia đình';
+      document.getElementById('displayGuest').textContent = guest || 'Quý Gia đình';
       document.getElementById('displayTime').textContent = time || '17h30';
 
       if (phone === '0383.636.323 - 0378.259.323' || !phone) {
